@@ -10,6 +10,13 @@ computer. Every user gets a persistent cloud machine, pre-configured with an
 agent and the tools it needs. They work through a familiar filesystem, ask for
 things in plain language, and watch the results appear as the agent works.
 
+> **Status:** the hosted app is no longer online. The full code is here, and the
+> Docker setup for running it locally is described below.
+
+![The HeySnap home screen, showing one running computer](docs/images/computers.png)
+
+[Watch the 90-second recording and read how it works](https://aryan-dhamani.vercel.app/projects/heysnap-ai)
+
 ## What HeySnap Feels Like
 
 ### A computer, not a developer tool
@@ -56,6 +63,8 @@ state, and issues short-lived access sessions. A machine never exposes its
 runtime port to the public internet. Instead, it dials outward to the gateway,
 which multiplexes filesystem, preview, agent, and browser-control traffic over
 one authenticated tunnel.
+
+![Web and mobile clients reach the cloud server, and each machine dials out to it through one tunnel](docs/images/architecture.png)
 
 ```text
 User opens HeySnap
@@ -188,7 +197,6 @@ artifacts, and base machine image.
 
 ## Project Status
 
-HeySnap is an actively evolving product. The repository contains the complete
-web, mobile, control-plane, gateway, machine-runtime, and infrastructure
-implementation, but public signup is not currently enabled. Users are created
-through the administration surface.
+The hosted version at `app.heysnap.xyz` has been shut down. This repository keeps
+the web app, mobile app, control plane, gateway, machine runtime and
+infrastructure code as they were.
